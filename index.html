@@ -227,29 +227,13 @@
       border: 0;
     }
 
-    /* 게시판 내용 높이는 폭 278~478px 구간에서 실측 650px로 거의 일정하다.
-       좁은 폭에서 글자가 한 줄 더 접힐 여유만 조금씩 더 둔다. */
-    @media (max-width: 459px) {
+    /* 실측(2026-11-30): 소개글을 '이야기.' 뒤에서 줄바꿈한 상태에서
+       게시판 내용 높이는 iframe 폭 316~478px 구간에서 650px로 일정하다.
+       폭 312px 이하(허브 화면 폭 352px 이하)에서는 소개글 둘째 줄이
+       한 줄 더 접혀 671px가 되므로 그 구간만 높이를 따로 잡는다. */
+    @media (max-width: 352px) {
       .guestbook-frame iframe {
-        height: 656px;
-      }
-    }
-
-    @media (max-width: 439px) {
-      .guestbook-frame iframe {
-        height: 658px;
-      }
-    }
-
-    @media (max-width: 394px) {
-      .guestbook-frame iframe {
-        height: 662px;
-      }
-    }
-
-    @media (max-width: 344px) {
-      .guestbook-frame iframe {
-        height: 668px;
+        height: 675px;
       }
     }
 
