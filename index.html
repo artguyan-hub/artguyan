@@ -208,7 +208,7 @@
     }
 
     .section-desc {
-      font-size: 12px;
+      font-size: 13px;
       color: var(--muted);
       margin-top: -4px;
     }
@@ -223,38 +223,33 @@
     .guestbook-frame iframe {
       display: block;
       width: 100%;
-      height: 688px;
+      height: 654px;
       border: 0;
     }
 
-    /* 게시판 실제 내용 높이는 폭이 좁을수록 길어진다. 폭 구간마다 여백 없이 맞춘다. */
-    @media (max-width: 509px) {
-      .guestbook-frame iframe {
-        height: 706px;
-      }
-    }
-
+    /* 게시판 내용 높이는 폭 278~478px 구간에서 실측 650px로 거의 일정하다.
+       좁은 폭에서 글자가 한 줄 더 접힐 여유만 조금씩 더 둔다. */
     @media (max-width: 459px) {
       .guestbook-frame iframe {
-        height: 742px;
+        height: 656px;
       }
     }
 
     @media (max-width: 439px) {
       .guestbook-frame iframe {
-        height: 762px;
+        height: 658px;
       }
     }
 
     @media (max-width: 394px) {
       .guestbook-frame iframe {
-        height: 779px;
+        height: 662px;
       }
     }
 
     @media (max-width: 344px) {
       .guestbook-frame iframe {
-        height: 821px;
+        height: 668px;
       }
     }
 
